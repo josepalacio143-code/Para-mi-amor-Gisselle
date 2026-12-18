@@ -1,5 +1,5 @@
 <template>
-  <div class="fixed top-4 right-4 z-40 sm:top-6 sm:right-6">
+  <div class="fixed right-3 bottom-3 z-40 sm:right-6 sm:bottom-6">
     <audio
       ref="audioRef"
       :src="currentTrack.src"
@@ -11,7 +11,7 @@
     />
 
     <div
-      class="glass-card-strong flex items-center gap-1.5 rounded-full px-2.5 py-2 text-xs text-[#f8f4ec] transition-all duration-300"
+      class="glass-card-strong flex items-center gap-1 rounded-full px-2 py-1.5 text-xs text-[#f8f4ec] opacity-90 transition-all duration-300 hover:opacity-100"
     >
       <!-- Canción anterior -->
       <button
@@ -49,7 +49,7 @@
       <button
         type="button"
         @click="togglePlay"
-        class="max-w-[115px] cursor-pointer px-1 text-left sm:max-w-[160px]"
+        class="max-w-[98px] cursor-pointer px-1 text-left sm:max-w-[145px]"
       >
         <p class="truncate text-[11px] font-medium text-[#f8f4ec]/90">
           {{ hasError ? 'Agrega cancion.mp3' : currentTrack.title }}

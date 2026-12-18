@@ -16,7 +16,7 @@
       <!-- Experiencia principal -->
       <main
         v-else
-        class="relative z-10 mx-auto flex w-full max-w-2xl flex-col gap-10 pt-20 pb-12 sm:gap-12 sm:pt-16"
+        class="relative z-10 mx-auto flex w-full max-w-2xl flex-col gap-10 pt-10 pb-24 sm:gap-12 sm:pt-12"
       >
         <!-- Encabezado limpio -->
         <header class="px-5 text-center">
