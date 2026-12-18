@@ -16,26 +16,42 @@
           aria-hidden="true"
         />
 
-        <div class="modal-panel glass-card-strong relative z-50 max-h-[90dvh] w-full max-w-lg overflow-y-auto rounded-3xl p-6 sm:p-8">
+        <div
+          class="modal-panel relative z-50 flex max-h-[90dvh] w-full max-w-lg flex-col overflow-hidden rounded-3xl border border-[#e6c27a]/50 bg-gradient-to-b from-[#292014]/95 via-[#1c1714]/95 to-[#12151f]/95 shadow-[0_24px_60px_-12px_rgba(0,0,0,0.85),inset_0_0_0_1px_rgba(230,194,122,0.16)] backdrop-blur-xl"
+        >
+          <!-- Destello navideño superior sutil -->
+          <div
+            class="pointer-events-none absolute inset-x-0 top-0 h-28 rounded-t-3xl bg-gradient-to-b from-[#e6c27a]/10 to-transparent"
+            aria-hidden="true"
+          />
+
           <button
             type="button"
             @click="$emit('close')"
             aria-label="Cerrar carta"
-            class="absolute top-4 right-4 flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#f8f4ec]/15 bg-[#0b1320]/75 text-sm text-[#f8f4ec]/80 transition-colors hover:border-[#e6c27a]/50 hover:text-[#e6c27a]"
+            class="absolute top-4 right-4 z-20 flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#e6c27a]/30 bg-[#0b1320]/80 text-sm text-[#f8f4ec]/90 transition-colors hover:border-[#e6c27a]/65 hover:text-[#e6c27a]"
           >
             ✕
           </button>
 
-          <div class="text-center">
-            <div class="mx-auto mb-3 flex h-11 w-11 items-center justify-center rounded-full border border-[#e6c27a]/40 bg-[#e6c27a]/15 text-[#e6c27a]">
+          <div class="festive-scroll my-2 mr-1.5 overflow-y-auto px-5 py-4 sm:px-7 sm:py-6">
+
+          <div class="relative text-center">
+            <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full border border-[#e6c27a]/50 bg-gradient-to-br from-[#e6c27a]/25 to-[#8b2c3e]/30 text-[#f5dc9b] shadow-[0_0_24px_rgba(230,194,122,0.22)]">
               ★
             </div>
-            <p class="text-[11px] font-medium tracking-[0.22em] text-[#e6c27a]/80 uppercase">
+            <p class="text-[11px] font-medium tracking-[0.22em] text-[#e6c27a]/85 uppercase">
               {{ letter.eyebrow }}
             </p>
             <h2 class="font-serif-display mt-1.5 text-2xl font-semibold text-[#f8f4ec] sm:text-3xl">
               {{ letter.title }}
             </h2>
+            <!-- Separador navideño sutil -->
+            <div class="mx-auto mt-3 flex items-center justify-center gap-2 text-[10px] text-[#e6c27a]/65" aria-hidden="true">
+              <span class="h-px w-10 bg-gradient-to-r from-transparent to-[#e6c27a]/50" />
+              <span>✦</span>
+              <span class="h-px w-10 bg-gradient-to-l from-transparent to-[#e6c27a]/50" />
+            </div>
           </div>
 
           <div class="mt-6 space-y-4 text-sm leading-relaxed text-[#f8f4ec]/85 sm:text-[15px]">
@@ -73,6 +89,7 @@
                 </span>
               </div>
             </div>
+          </div>
           </div>
         </div>
       </div>

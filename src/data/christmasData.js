@@ -265,4 +265,19 @@ export const christmasData = {
       'Deseo que esta Navidad te abrace todo lo bonito que mereces.',
     ],
   },
+
+  // --------------------------------------------------------------------------
+  // 9. Regalo izquierdo bajo el árbol: Mapa de América (28 de septiembre)
+  // --------------------------------------------------------------------------
+  nightSky: {
+    eyebrow: '28 de septiembre de 2026',
+    title: 'Dos luces en un mismo cielo',
+    message:
+      'Entre Santo Domingo y Acarigua hay un mar de por medio, pero desde aquel 28 de septiembre un hilo rojo nos mantiene unidos sin importar la distancia.',
+    note: {
+      code: 'ES',
+      dir: 'ltr',
+      text: 'Santo Domingo ↔ Acarigua',
+    },
+  },
 }

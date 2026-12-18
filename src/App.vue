@@ -43,6 +43,7 @@
           @select-memory="openMemory"
           @open-star="letterOpen = true"
           @open-gift="snowGlobeOpen = true"
+          @open-sky="nightSkyOpen = true"
         />
 
         <!-- 4. Botón discreto de deseo -->
@@ -81,6 +82,13 @@
       :open="snowGlobeOpen"
       @close="snowGlobeOpen = false"
     />
+
+    <!-- Modal del cielo del 28 de septiembre -->
+    <NightSkyModal
+      :open="nightSkyOpen"
+      :sky="christmasData.nightSky"
+      @close="nightSkyOpen = false"
+    />
   </div>
 </template>
 
@@ -97,6 +105,7 @@ import MemoryModal from './components/MemoryModal.vue'
 import FinalLetterModal from './components/FinalLetterModal.vue'
 import WishButton from './components/WishButton.vue'
 import SnowGlobeModal from './components/SnowGlobeModal.vue'
+import NightSkyModal from './components/NightSkyModal.vue'
 
 const giftOpened = ref(false)
 const musicPlayerRef = ref(null)
@@ -104,6 +113,7 @@ const selectedMemory = ref(null)
 const openedMemoryIds = ref([])
 const letterOpen = ref(false)
 const snowGlobeOpen = ref(false)
+const nightSkyOpen = ref(false)
 
 const handleOpenGift = () => {
   giftOpened.value = true

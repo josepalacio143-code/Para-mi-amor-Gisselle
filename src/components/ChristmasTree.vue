@@ -205,7 +205,65 @@
           />
         </g>
 
-        <!-- Regalo interactivo debajo del árbol -->
+        <!-- Regalo izquierdo bajo el árbol (El cielo del 28 de septiembre) -->
+        <g
+          class="cursor-pointer group outline-none focus:outline-none"
+          role="button"
+          tabindex="0"
+          aria-label="Abrir regalo del cielo del 28 de septiembre"
+          @click="$emit('open-sky')"
+          @keydown.enter="$emit('open-sky')"
+          @keydown.space.prevent="$emit('open-sky')"
+        >
+          <rect x="78" y="338" width="58" height="60" fill="transparent" />
+          <circle
+            cx="108"
+            cy="368"
+            r="25"
+            fill="#e6c27a"
+            fill-opacity="0.16"
+            class="animate-soft-pulse"
+          />
+          <ellipse cx="108" cy="390" rx="22" ry="4.5" fill="#070d16" opacity="0.6" />
+          <g
+            class="transition-transform duration-300 group-hover:scale-105"
+            style="transform-box: fill-box; transform-origin: center bottom"
+          >
+            <rect
+              x="90"
+              y="359"
+              width="36"
+              height="29"
+              rx="4"
+              fill="#193829"
+              stroke="#e6c27a"
+              stroke-opacity="0.65"
+              stroke-width="1"
+            />
+            <rect x="105" y="359" width="6" height="29" fill="#e6c27a" />
+            <rect
+              x="87"
+              y="352"
+              width="42"
+              height="9"
+              rx="3"
+              fill="#224c38"
+              stroke="#e6c27a"
+              stroke-opacity="0.75"
+              stroke-width="1"
+            />
+            <rect x="105" y="352" width="6" height="9" fill="#f0d494" />
+            <path
+              d="M108 352 C101 343, 93 346, 98 352 Z M108 352 C115 343, 123 346, 118 352 Z"
+              fill="#f0d494"
+              stroke="#fff3d1"
+              stroke-width="0.6"
+            />
+            <circle cx="108" cy="352" r="2.6" fill="#fff3d1" />
+          </g>
+        </g>
+
+        <!-- Regalo derecho interactivo debajo del árbol -->
         <g
           class="cursor-pointer group outline-none focus:outline-none"
           role="button"
@@ -323,13 +381,22 @@
           }}
         </button>
 
-        <button
-          type="button"
-          @click="$emit('open-gift')"
-          class="cursor-pointer text-xs font-medium text-[#f8f4ec]/75 underline-offset-4 transition-colors hover:text-[#e6c27a] hover:underline"
-        >
-          🎁 Toca el regalo bajo el árbol
-        </button>
+        <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+          <button
+            type="button"
+            @click="$emit('open-sky')"
+            class="cursor-pointer text-xs font-medium text-[#f8f4ec]/75 underline-offset-4 transition-colors hover:text-[#e6c27a] hover:underline"
+          >
+            🌌 Regalo izquierdo: nuestro cielo
+          </button>
+          <button
+            type="button"
+            @click="$emit('open-gift')"
+            class="cursor-pointer text-xs font-medium text-[#f8f4ec]/75 underline-offset-4 transition-colors hover:text-[#e6c27a] hover:underline"
+          >
+            🎁 Regalo derecho: globo de nieve
+          </button>
+        </div>
 
         <Transition name="fade">
           <p v-if="lockedHint" class="text-xs text-[#e6c27a]">
@@ -351,7 +418,7 @@ const props = defineProps({
   starTooltip: { type: String, default: '' },
 })
 
-const emit = defineEmits(['select-memory', 'open-star', 'open-gift'])
+const emit = defineEmits(['select-memory', 'open-star', 'open-gift', 'open-sky'])
 
 const lockedHint = ref(false)
 let hintTimer = null
