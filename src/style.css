@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-arabic: "Amiri", "Noto Naskh Arabic", serif;
+
+  --color-midnight: #0b1320;
+  --color-midnight-light: #132238;
+  --color-gold: #e6c27a;
+  --color-gold-soft: #d4af63;
+  --color-cream: #f8f4ec;
+  --color-wine: #7a2838;
+  --color-pine: #193829;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background: linear-gradient(180deg, #0b1320 0%, #0f1b2e 50%, #132238 100%);
+    min-height: 100%;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  svg g:focus {
+    outline: none;
+  }
+
+  body {
+    min-height: 100dvh;
+    background: radial-gradient(circle at 50% 0%, rgba(230, 194, 122, 0.06) 0%, transparent 55%),
+      linear-gradient(180deg, #0b1320 0%, #0f1b2e 50%, #132238 100%);
+    color: #f8f4ec;
+    overflow-x: hidden;
+  }
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  line-height: 1.75;
+}
+
+/* Glassmorphism sutil navideño */
+.glass-card {
+  background: rgba(19, 34, 56, 0.52);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(230, 194, 122, 0.16);
+  box-shadow: 0 12px 40px -12px rgba(4, 9, 18, 0.65), inset 0 1px 0 rgba(248, 244, 236, 0.05);
+}
+
+.glass-card-strong {
+  background: rgba(12, 21, 36, 0.88);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(230, 194, 122, 0.25);
+  box-shadow: 0 24px 60px -12px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(248, 244, 236, 0.08);
+}
+
+/* Transiciones suaves de Vue */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.modal-enter-active,
+.modal-leave-active {
+  transition: opacity 0.35s ease;
+}
+
+.modal-enter-from,
+.modal-leave-to {
+  opacity: 0;
+}
+
+.modal-enter-active .modal-panel,
+.modal-leave-active .modal-panel {
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease;
+}
+
+.modal-enter-from .modal-panel,
+.modal-leave-to .modal-panel {
+  transform: scale(0.95) translateY(12px);
+  opacity: 0;
+}
+
+/* Animaciones sutiles */
+@keyframes soft-pulse {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes star-glow {
+  0%, 100% {
+    filter: drop-shadow(0 0 8px rgba(230, 194, 122, 0.55));
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(230, 194, 122, 0.95));
+  }
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.animate-soft-pulse {
+  animation: soft-pulse 3s ease-in-out infinite;
+}
+
+.animate-star-glow {
+  animation: star-glow 2.8s ease-in-out infinite;
+}
+
+.animate-twinkle {
+  animation: twinkle var(--twinkle-duration, 3.2s) ease-in-out infinite;
+  animation-delay: var(--twinkle-delay, 0s);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-soft-pulse,
+  .animate-star-glow,
+  .animate-twinkle {
+    animation: none;
+  }
+}
