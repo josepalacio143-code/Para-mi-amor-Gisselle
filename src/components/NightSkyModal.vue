@@ -7,7 +7,6 @@
         role="dialog"
         aria-modal="true"
         :aria-label="sky.title"
-        @click.self="$emit('close')"
       >
         <div
           class="modal-panel relative max-h-[90dvh] w-full max-w-md overflow-y-auto rounded-3xl border border-[#e6c27a]/35 bg-gradient-to-b from-[#251424]/95 via-[#1a1326]/95 to-[#111528]/95 p-5 text-center shadow-[0_24px_60px_-12px_rgba(0,0,0,0.85),inset_0_1px_0_rgba(248,244,236,0.1)] backdrop-blur-xl sm:p-6"

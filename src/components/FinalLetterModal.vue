@@ -7,7 +7,6 @@
         role="dialog"
         aria-modal="true"
         :aria-label="letter.title"
-        @click.self="$emit('close')"
       >
         <!-- Canvas sutil de destellos dorados -->
         <canvas

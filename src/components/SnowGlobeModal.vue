@@ -7,7 +7,6 @@
         role="dialog"
         aria-modal="true"
         aria-label="Globo de Nieve 3D Interactivo"
-        @click.self="$emit('close')"
       >
         <div
           class="modal-panel glass-card-strong relative h-[84dvh] max-h-[700px] w-full max-w-md overflow-hidden rounded-3xl shadow-2xl"
