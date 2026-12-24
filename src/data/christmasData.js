@@ -237,10 +237,10 @@ export const christmasData = {
   finalLetter: {
     starTooltip: 'Toca la estrella para leer tu carta',
     eyebrow: 'Desde la estrella más alta',
-    title: 'Para ti, Gisselle',
+    title: 'Para ti, Gisselle mi Princesa',
     paragraphs: [
       'Quería darte algo distinto esta Navidad: un lugar pequeño y tranquilo donde pudieras sentirte tan especial como eres para mí todos los días.',
-      'Gracias por tu paciencia, por tu ternura, por cada conversación y por enseñarme que el cariño verdadero no entiende de fronteras ni de husos horarios.',
+      'Gracias por tu paciencia, por tu ternura, por cada conversación y por enseñarme que el cariño verdadero no entiende de fronteras.',
       'Que esta Navidad te abrace fuerte, ilumine tus sueños y nos acerque un poquito más a ese momento en el que por fin celebremos frente a frente.',
     ],
     signature: 'Con todo mi amor, Jose Gregorio',
@@ -260,7 +260,7 @@ export const christmasData = {
   wishSection: {
     buttonLabel: 'Pedir un deseo ✨',
     messages: [
-      'Mi deseo de Navidad siempre vas a ser tú, Gisselle.',
+      'Mi deseo de Navidad siempre vas a ser tú, mi Amor.',
       'Que cada estrella nos acerque un poco más a vernos sonreír.',
       'Deseo que esta Navidad te abrace todo lo bonito que mereces.',
     ],
