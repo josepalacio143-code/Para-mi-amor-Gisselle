@@ -202,7 +202,7 @@ export const christmasData = {
       titulo: 'Promesas en voz baja',
       imagen: './images/recuerdo7.jpeg',
       mensaje:
-        'Cada vez que tu carita, esa mirada llena brillos, esas pestañas y esa tierna expresión me vuelvo enamorar .',
+        'Cada vez que veo tu carita, esa mirada llena brillos, esas pestañas y esa tierna expresión me vuelvo enamorar de ti.',
       notaIdioma: {
         code: 'AR',
         dir: 'rtl',
