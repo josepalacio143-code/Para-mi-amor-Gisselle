@@ -128,7 +128,6 @@ export const christmasData = {
     {
       id: 1,
       titulo: 'El comienzo de nuestra historia',
-      fecha: 'septiembre 2026',
       imagen: './images/recuerdo1.jpeg',
       mensaje:
         'Todavía recuerdo la primera vez que escuché tu voz, y lo sorprendente que fue escucharte hablar tantos idiomas acompañado de esa linda carita .',
@@ -141,7 +140,6 @@ export const christmasData = {
     {
       id: 2,
       titulo: 'Llamadas que duran hasta tarde',
-      fecha: 'septiembre 2026',
       imagen: './images/recuerdo2.jpeg',
       mensaje:
         'No importa la hora ni el cansancio del día; escuchar tu risa al otro lado siempre logra reiniciar mi mundo.',
@@ -154,10 +152,9 @@ export const christmasData = {
     {
       id: 3,
       titulo: 'Bajo el mismo cielo',
-      fecha: 'septiembre 2026',
       imagen: './images/recuerdo3.jpeg',
       mensaje:
-        'Aunque estemos en lugares distintos, siempre me calma saber que miramos las mismas estrellas cada noche.',
+        'Aunque estemos en lugares distintos, siempre me calma saber que miramos las mismas estrellas cada noche, pero ninguna brilla tanto como tú.',
       notaIdioma: {
         code: 'FR',
         dir: 'ltr',
@@ -167,7 +164,6 @@ export const christmasData = {
     {
       id: 4,
       titulo: 'Tu luz en mis días',
-      fecha: 'septiembre 2026',
       imagen: './images/recuerdo4.jpeg',
       mensaje:
         'Admiro tu inteligencia, tu dulzura y la forma en la que haces especial incluso el día más común.',
@@ -180,7 +176,6 @@ export const christmasData = {
     {
       id: 5,
       titulo: 'Pequeños mensajes inesperados',
-      fecha: 'septiembre 2026',
       imagen: './images/recuerdo5.jpeg',
       mensaje:
         'Cada notificación tuya sigue sacándome la misma sonrisa tonta que el primer mes.',
@@ -193,10 +188,9 @@ export const christmasData = {
     {
       id: 6,
       titulo: 'Conversaciones en mil matices',
-      fecha: 'septiembre 2026',
       imagen: './images/recuerdo6.jpeg',
       mensaje:
-        'Me enamora escucharte cambiar de idioma con tanta naturalidad, pero más me enamora lo que dices cuando hablas desde el corazón.',
+        'Me enamora escucharte cambiar de idioma con tanta facilidad, pero más me enamora lo que dices cuando hablas desde ese corazóncito.',
       notaIdioma: {
         code: 'FR',
         dir: 'ltr',
@@ -206,10 +200,9 @@ export const christmasData = {
     {
       id: 7,
       titulo: 'Promesas en voz baja',
-      fecha: 'septiembre 2026',
       imagen: './images/recuerdo7.jpeg',
       mensaje:
-        'Guardo cada plan que hemos imaginado juntos como un tesoro que muy pronto vamos a vivir de verdad.',
+        'Cada vez que tu carita, esa mirada llena brillos, esas pestañas y esa tierna expresión me vuelvo enamorar .',
       notaIdioma: {
         code: 'AR',
         dir: 'rtl',
@@ -219,10 +212,9 @@ export const christmasData = {
     {
       id: 8,
       titulo: 'Esta Navidad y las que vienen',
-      fecha: 'Diciembre 2026',
       imagen: './images/recuerdo8.jpeg',
       mensaje:
-        'Falta cada vez menos para cambiar las pantallas por abrazos largos y celebrar sin relojes ni distancias.',
+        'Falta cada vez menos para cambiar las pantallas por abrazos largos y celebrar sin relojes ni distancias, para estar finalmente juntos.',
       notaIdioma: {
         code: 'EN',
         dir: 'ltr',
@@ -239,8 +231,8 @@ export const christmasData = {
     eyebrow: 'Desde la estrella más alta',
     title: 'Para ti, Gisselle mi Princesa',
     paragraphs: [
-      'Quería darte algo distinto esta Navidad: un lugar pequeño y tranquilo donde pudieras sentirte tan especial como eres para mí todos los días.',
-      'Gracias por tu paciencia, por tu ternura, por cada conversación y por enseñarme que el cariño verdadero no entiende de fronteras.',
+      'Quería darte algo distinto esta Navidad: un lugar pequeño y tranquilo donde pudieras sentirte tan especial como lo eres para mí todos los días.',
+      'Gracias por tu paciencia, por tu ternura, por cada conversación y por enseñarme que el cariño verdadero no entiende de fronteras, y que realmente puede existir en este mundo.',
       'Que esta Navidad te abrace fuerte, ilumine tus sueños y nos acerque un poquito más a ese momento en el que por fin celebremos frente a frente.',
     ],
     signature: 'Con todo mi amor, Jose Gregorio',

@@ -33,10 +33,7 @@
               />
             </div>
 
-            <div class="mt-3 flex items-center justify-between px-1">
-              <span class="text-[11px] font-semibold tracking-wider text-[#7a2838] uppercase">
-                {{ memory.fecha }}
-              </span>
+            <div class="mt-3 flex items-center justify-end px-1">
               <span class="text-[11px] font-medium text-[#0b1320]/50">
                 Recuerdo {{ memory.id }} / {{ total }}
               </span>
