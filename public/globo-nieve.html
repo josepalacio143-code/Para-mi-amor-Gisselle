@@ -1405,8 +1405,10 @@
                 coupleGroup.add(girl);
 
                 coupleGroup.add(createDecorations());
-                coupleGroup.add(createWhiteHens());
                 globeRoot.add(coupleGroup);
+
+                // Las 3 gallinitas blancas permanecen visibles tanto en modelo 3D como en modo foto
+                globeRoot.add(createWhiteHens());
 
                 // 7 arbolitos nevados de fondo
                 globeRoot.add(createSnowyTrees());
